@@ -1,0 +1,5 @@
+# Same pins as the upstream project, so the baseline stays comparable.
+numpy==2.1.1
+matplotlib==3.9.2
+scipy==1.14.1
+opencv-python==4.10.0.84

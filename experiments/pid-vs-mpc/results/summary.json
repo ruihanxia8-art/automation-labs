@@ -1,0 +1,32 @@
+[
+  {
+    "controller": "pid",
+    "completed": true,
+    "waypoints": 36,
+    "waypoints_reached": 36,
+    "steps": 217,
+    "sim_time_s": 108.0,
+    "wall_time_s": 0.01,
+    "path_length_px": 966.5,
+    "reference_length_px": 1000.0,
+    "path_inefficiency": 0.966,
+    "cross_track_mean": 0.46,
+    "cross_track_rms": 1.075,
+    "cross_track_max": 4.067
+  },
+  {
+    "controller": "mpc",
+    "completed": true,
+    "waypoints": 36,
+    "waypoints_reached": 36,
+    "steps": 201,
+    "sim_time_s": 100.0,
+    "wall_time_s": 3.19,
+    "path_length_px": 971.6,
+    "reference_length_px": 1000.0,
+    "path_inefficiency": 0.972,
+    "cross_track_mean": 0.589,
+    "cross_track_rms": 1.513,
+    "cross_track_max": 5.922
+  }
+]

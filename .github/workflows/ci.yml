@@ -1,0 +1,38 @@
+name: benchmark
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pid-vs-mpc:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: experiments/pid-vs-mpc
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch upstream simulator
+        run: |
+          git clone --quiet https://github.com/KoKoLates/differential-wheeled-robots.git upstream
+          git -C upstream checkout --quiet 3be876867d9a914113f05187b19a8d82c31b96fa
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --quiet --upgrade pip
+          python -m pip install --quiet numpy==2.1.1 matplotlib==3.9.2 scipy==1.14.1 opencv-python-headless==4.10.0.84
+
+      - name: Run benchmark
+        run: python metrics.py --path square --upstream upstream
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: pid-vs-mpc-results
+          path: experiments/pid-vs-mpc/results

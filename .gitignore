@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mplcache/
+.env
+*.log
+
+# 上游代码不提交：每个实验用 setup.ps1 拉取
+experiments/*/upstream/
+
+*.zip
+*.tar.gz
