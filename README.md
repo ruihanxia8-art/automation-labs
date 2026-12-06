@@ -8,7 +8,7 @@
 
 | 实验 | 方向 | 基线 | 状态 |
 |---|---|---|---|
-| [`pid-vs-mpc`](experiments/pid-vs-mpc) | 差速轮轨迹跟踪控制 | [KoKoLates/differential-wheeled-robots](https://github.com/KoKoLates/differential-wheeled-robots)（MIT） | 基线已复现，调参实验中 |
+| [`pid-vs-mpc`](experiments/pid-vs-mpc) | 差速轮轨迹跟踪控制 | [KoKoLates/differential-wheeled-robots](https://github.com/KoKoLates/differential-wheeled-robots)（MIT） | 基线 + 调参完成：平均横向误差 0.235 px（较 PID 基线低 48.9%） |
 
 ## 方法论
 
